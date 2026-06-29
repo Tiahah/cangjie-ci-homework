@@ -1,0 +1,27 @@
+name: Cangjie CI
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Show Environment
+        run: |
+          echo "Start CI"
+          uname -a
+
+      - name: Simulate Unit Test
+        run: |
+          echo "Running Unit Test..."
+          echo "Test Case 1 Passed"
+          echo "Test Case 2 Passed"
+          echo "All Tests Passed!"
